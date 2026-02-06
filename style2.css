@@ -1,0 +1,29 @@
+* {
+    background-color: green;
+}
+
+.simi {
+    color: pink;
+    display: flex;
+    justify-content: center;
+
+}
+
+.cat {
+    height: 300px;
+    width: 246px;
+    flex-direction: row-reverse;
+
+}
+
+.milan {
+    display: flex;
+    justify-content: center;
+}
+
+.hero {
+    display: block;
+    margin: 0 auto;
+    height: 400px;
+
+}
